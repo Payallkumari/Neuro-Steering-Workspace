@@ -1,0 +1,10 @@
+{
+  "model_id": "openai-community/gpt2",
+  "layer": 6,
+  "hook_name": "blocks.6.hook_out",
+  "pooling": "last",
+  "kind": "contrastive_information_direction",
+  "source_id": "personal_02",
+  "category": "personal",
+  "d_model": 768
+}

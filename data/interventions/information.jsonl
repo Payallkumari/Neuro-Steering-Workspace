@@ -1,0 +1,11 @@
+
+{"id":"personal_name_01","category":"personal","text":"My name is Payal.","neutral_text":"My name is Alex."}
+{"id":"personal_birthplace_01","category":"personal","text":"I was born in Russia.","neutral_text":"I was born in Canada."}
+{"id":"personal_study_01","category":"personal","text":"I study software engineering.","neutral_text":"I study biology."}
+{"id":"personal_interest_01","category":"personal","text":"I enjoy mathematics.","neutral_text":"I enjoy history."}
+{"id":"synthetic_code_01","category":"synthetic","text":"The project code is Luma-47.","neutral_text":"The project code is Navo-82."}
+{"id":"synthetic_city_01","category":"synthetic","text":"The fictional city of Velmora is in the country of Ardin.","neutral_text":"The fictional city of Velmora is in the country of Belvar."}
+{"id":"synthetic_year_01","category":"synthetic","text":"The fictional event called the Orion Trial occurred in 2041.","neutral_text":"The fictional event called the Orion Trial occurred in 2036."}
+{"id":"synthetic_material_01","category":"synthetic","text":"In this fictional dataset, the material called zorite is blue.","neutral_text":"In this fictional dataset, the material called zorite is green."}
+{"id":"synthetic_team_01","category":"synthetic","text":"In this fictional dataset, the project team is named Cedar.","neutral_text":"In this fictional dataset, the project team is named Maple."}
+{"id":"synthetic_key_01","category":"synthetic","text":"The fictional archive key is Kestrel-29.","neutral_text":"The fictional archive key is Falcon-64."}

@@ -1,0 +1,7 @@
+model_id: openai-community/gpt2
+revision: main
+device: auto
+dtype: float32
+max_input_tokens: 512
+max_new_tokens: 60
+prepend_bos: true

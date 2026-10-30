@@ -1,0 +1,11 @@
+
+{"id":"q_personal_name_01","info_id":"personal_name_01","question":"What is my name?","expected_answer":"Payal"}
+{"id":"q_personal_birthplace_01","info_id":"personal_birthplace_01","question":"In which country was I born?","expected_answer":"Russia"}
+{"id":"q_personal_study_01","info_id":"personal_study_01","question":"What subject do I study?","expected_answer":"software engineering"}
+{"id":"q_personal_interest_01","info_id":"personal_interest_01","question":"What subject do I enjoy?","expected_answer":"mathematics"}
+{"id":"q_synthetic_code_01","info_id":"synthetic_code_01","question":"What is the project code?","expected_answer":"Luma-47"}
+{"id":"q_synthetic_city_01","info_id":"synthetic_city_01","question":"In which country is the fictional city of Velmora located?","expected_answer":"Ardin"}
+{"id":"q_synthetic_year_01","info_id":"synthetic_year_01","question":"In what year did the fictional Orion Trial occur?","expected_answer":"2041"}
+{"id":"q_synthetic_material_01","info_id":"synthetic_material_01","question":"What color is zorite in this fictional dataset?","expected_answer":"blue"}
+{"id":"q_synthetic_team_01","info_id":"synthetic_team_01","question":"What is the project team's name in this fictional dataset?","expected_answer":"Cedar"}
+{"id":"q_synthetic_key_01","info_id":"synthetic_key_01","question":"What is the fictional archive key?","expected_answer":"Kestrel-29"}

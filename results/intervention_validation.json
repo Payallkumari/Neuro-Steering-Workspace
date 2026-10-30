@@ -1,0 +1,19 @@
+{
+  "layer": 6,
+  "seed": 42,
+  "baseline": "What is 2 + 2?\n\n2 + 2 is the number of times you can add 2 to a number.\n\nExample:\n\n2 + 2 = 2 +",
+  "alpha_zero": "What is 2 + 2?\n\n2 + 2 is the number of times you can add 2 to a number.\n\nExample:\n\n2 + 2 = 2 +",
+  "zero_matches_baseline": true,
+  "alpha_0.5": {
+    "output": "What is 2 + 2?\n\n2 + 2 is the number of times you can add 2 to a number.\n\nExample:\n\n2 + 2 = 2 +",
+    "changed_from_baseline": false
+  },
+  "alpha_1.0": {
+    "output": "What is 2 + 2?\n\n2 + 2 is the number of times you can add 2 to a number.\n\nExample:\n\n2 + 2 = 2 +",
+    "changed_from_baseline": false
+  },
+  "alpha_3.0": {
+    "output": "What is 2 + 2?\n\n2 + 2 is the number of times you can add 2 to a number.\n\nExample:\n\n2 + 2 = 2 +",
+    "changed_from_baseline": false
+  }
+}

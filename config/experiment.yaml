@@ -1,0 +1,9 @@
+hook_template: blocks.{layer}.hook_out
+candidate_layers: [2, 4, 6, 8, 10]
+pooling: last
+alpha_values: [-5, -3, -2, -1, 0, 1, 2, 3, 5]
+seeds: [42, 43, 44]
+max_new_tokens: 60
+do_sample: false
+temperature: 1.0
+top_p: 1.0
